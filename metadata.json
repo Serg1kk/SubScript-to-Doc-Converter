@@ -1,0 +1,5 @@
+{
+  "name": "SubScript Converter",
+  "description": "A modern tool to convert SRT subtitles into readable DOCX or PDF documents, with optional AI-powered text cleanup and formatting.",
+  "requestFramePermissions": []
+}
